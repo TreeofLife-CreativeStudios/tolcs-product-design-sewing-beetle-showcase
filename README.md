@@ -1,7 +1,7 @@
 # Sewing Beetle
 
-**An original TOLCS Product Design concept**  
-Tree of Life Creative Studios — Product Design & Innovation
+**An original TOLDS Product Design concept**  
+Tree of Life Discovery Studios — Product Design & Innovation
 
 Sewing Beetle is an original sewing-technology and product-design concept created by **Jessica Bronson**.
 
@@ -29,13 +29,13 @@ The concept draws on practical sewing experience, textile knowledge, visual prod
 
 This repository does not contain complete engineering drawings, manufacturing-ready files, detailed dimensions, proprietary mechanisms, full electronics plans, supplier information, or other reproduction-enabling materials.
 
-Complete development documentation is maintained privately under Tree of Life Creative Studios.
+Complete development documentation is maintained privately under Tree of Life Discovery Studios.
 
 ## Division
 
-Sewing Beetle is part of **TOLCS Product Design**, the Product Design & Innovation division of Tree of Life Creative Studios.
+Sewing Beetle is part of **TOLDS Product Design**, the Product Design & Innovation division of Tree of Life Discovery Studios.
 
-[Explore TOLCS Product Design](https://github.com/TreeofLife-CreativeStudios/tolcs-product-design)
+[Explore TOLDS Product Design](https://github.com/TreeofLife-DiscoveryStudios/tolcs-product-design)
 
 ## Creator
 
